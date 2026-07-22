@@ -1,0 +1,1313 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Goodnight, My Angel! - Membangun Dignity & Sense of Safety</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- QRCode JS Library for reliable offline generation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <!-- Google Fonts Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0f5ff',
+                            100: '#e0ebff',
+                            200: '#c3d7fe',
+                            300: '#97bbfd',
+                            400: '#6493fb',
+                            500: '#3b6cf6',
+                            600: '#254cd9',
+                            700: '#1d3ab2',
+                            800: '#1e328f',
+                            900: '#1d2c71',
+                            950: '#121b46',
+                        },
+                        angel: {
+                            purple: '#6B46C1',
+                            softBlue: '#38BDF8',
+                            lavender: '#EEF2FF',
+                            accent: '#F472B6'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    },
+                    boxShadow: {
+                        'glow': '0 0 25px -5px rgba(59, 108, 246, 0.25)',
+                        'soft': '0 10px 30px -10px rgba(0, 0, 0, 0.05)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-text {
+            background: linear-gradient(135deg, #1d3ab2 0%, #6B46C1 50%, #38BDF8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-pattern {
+            background-color: #f8fafc;
+            background-image: radial-gradient(#cbd5e1 0.75px, transparent 0.75px), radial-gradient(#cbd5e1 0.75px, #f8fafc 0.75px);
+            background-size: 30px 30px;
+            background-position: 0 0,15px 15px;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(226, 232, 240, 0.8);
+        }
+        #qrcode img, #qrcode canvas {
+            margin: 0 auto;
+            border-radius: 0.5rem;
+        }
+    </style>
+</head>
+<body class="font-sans bg-slate-50 text-slate-800 antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Navigation Header -->
+    <header class="sticky top-0 z-50 glass-card transition-all duration-300 border-b border-slate-200/60 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Logo Brand -->
+                <a href="#hero" class="flex items-center gap-3 group">
+                    <div class="relative w-12 h-12 flex items-center justify-center bg-gradient-to-tr from-brand-600 to-indigo-600 rounded-2xl shadow-md group-hover:scale-105 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-white" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M50 65 C30 50, 10 30, 15 15 C30 20, 40 35, 50 65 Z" fill="currentColor" fill-opacity="0.85"/>
+                            <path d="M50 65 C70 50, 90 30, 85 15 C70 20, 60 35, 50 65 Z" fill="currentColor" fill-opacity="0.85"/>
+                            <path d="M50 70 C25 60, 5 45, 10 30 C25 35, 38 48, 50 70 Z" fill="#38BDF8" fill-opacity="0.9"/>
+                            <path d="M50 70 C75 60, 95 45, 90 30 C75 35, 62 48, 50 70 Z" fill="#38BDF8" fill-opacity="0.9"/>
+                            <path d="M50 45 C45 35, 30 38, 35 50 C40 60, 50 68, 50 68 C50 68, 60 60, 65 50 C70 38, 55 35, 50 45 Z" fill="#FFFFFF"/>
+                            <circle cx="50" cy="30" r="5" fill="#FFFFFF"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-serif font-bold text-xl sm:text-2xl tracking-tight text-slate-900 group-hover:text-brand-600 transition-colors">
+                            Goodnight, <span class="text-brand-600 font-sans italic">My Angel!</span>
+                        </span>
+                        <span class="text-[10px] font-semibold uppercase tracking-wider text-slate-500">PKM-PM 2026 • Universitas Hasanuddin</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-1 lg:space-x-2 font-medium text-sm text-slate-700">
+                    <a href="#tentang" class="px-3 py-2 rounded-lg hover:text-brand-600 hover:bg-brand-50 transition-colors">Latar Belakang</a>
+                    <a href="#dimensi" class="px-3 py-2 rounded-lg hover:text-brand-600 hover:bg-brand-50 transition-colors">Program Utama</a>
+                    <a href="#mitra" class="px-3 py-2 rounded-lg hover:text-brand-600 hover:bg-brand-50 transition-colors">Mitra</a>
+                    <a href="#publikasi" class="px-3 py-2 rounded-lg hover:text-brand-600 hover:bg-brand-50 transition-colors relative flex items-center gap-1">
+                        Publikasi
+                        <span class="inline-flex items-center px-1.5 py-0.5 rounded-full text-[10px] font-bold bg-brand-100 text-brand-700">Update</span>
+                    </a>
+                    <a href="#materi" class="px-3 py-2 rounded-lg hover:text-brand-600 hover:bg-brand-50 transition-colors">Materi Edukasi</a>
+                    <a href="#luaran" class="px-3 py-2 rounded-lg hover:text-brand-600 hover:bg-brand-50 transition-colors">Luaran</a>
+                </nav>
+
+                <!-- Action Button & Mobile Toggle -->
+                <div class="flex items-center gap-3">
+                    <button onclick="openBreathingModal()" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-brand-600 to-angel-purple text-white font-semibold text-xs uppercase tracking-wider shadow-md hover:shadow-lg hover:scale-105 transition-all">
+                        <i class="fa-solid fa-wind"></i>
+                        <span>Fitur Ruang Aman</span>
+                    </button>
+
+                    <button onclick="openShareModal()" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-semibold text-xs transition-all shadow-sm">
+                        <i class="fa-solid fa-share-nodes text-brand-600"></i>
+                        <span>Bagikan</span>
+                    </button>
+                    
+                    <button id="mobileMenuBtn" class="md:hidden p-2.5 rounded-xl text-slate-600 hover:text-slate-900 hover:bg-slate-100 focus:outline-none">
+                        <i class="fa-solid fa-bars text-xl" id="menuIcon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 bg-white/95 backdrop-blur-md px-4 pt-3 pb-6 space-y-2 text-base font-medium">
+            <a href="#tentang" class="block px-3 py-2 rounded-lg text-slate-700 hover:bg-brand-50 hover:text-brand-600">Latar Belakang</a>
+            <a href="#dimensi" class="block px-3 py-2 rounded-lg text-slate-700 hover:bg-brand-50 hover:text-brand-600">Program Utama (5 Dimensi)</a>
+            <a href="#mitra" class="block px-3 py-2 rounded-lg text-slate-700 hover:bg-brand-50 hover:text-brand-600">Mitra Komunitas</a>
+            <a href="#publikasi" class="block px-3 py-2 rounded-lg text-slate-700 hover:bg-brand-50 hover:text-brand-600">Publikasi Kegiatan</a>
+            <a href="#materi" class="block px-3 py-2 rounded-lg text-slate-700 hover:bg-brand-50 hover:text-brand-600">Materi Edukasi</a>
+            <a href="#luaran" class="block px-3 py-2 rounded-lg text-slate-700 hover:bg-brand-50 hover:text-brand-600">Luaran Program</a>
+            <a href="#tim" class="block px-3 py-2 rounded-lg text-slate-700 hover:bg-brand-50 hover:text-brand-600">Tim Pengabdi</a>
+            <button onclick="openShareModal()" class="w-full mt-2 flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-slate-100 text-slate-800 font-semibold text-sm">
+                <i class="fa-solid fa-share-nodes text-brand-600"></i> Bagikan Link &amp; QR Code
+            </button>
+            <button onclick="openBreathingModal()" class="w-full mt-2 flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-brand-600 text-white font-medium text-sm">
+                <i class="fa-solid fa-wind"></i> Fitur Relaksasi Ruang Aman
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="relative hero-pattern pt-12 pb-20 lg:pt-20 lg:pb-28 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-2">
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-brand-100 text-brand-700 border border-brand-200">
+                            <i class="fa-solid fa-award text-brand-600"></i> Program Kreativitas Mahasiswa (PKM-PM) 2026
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800 border border-emerald-200">
+                            <i class="fa-solid fa-shield-heart text-emerald-600"></i> Pengabdian Kepada Masyarakat
+                        </span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-slate-900 leading-[1.15]">
+                        Membangun <span class="gradient-text">Dignity & Sense of Safety</span> Anak Korban Kekerasan
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-600 leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                        Intervensi psikososial berbasis komunitas <strong>(Community-Based Psychosocial Support)</strong> di Pattingalloang, Makassar melalui skema terintegrasi <span class="font-semibold text-brand-700">The Angel's Flight</span>.
+                    </p>
+
+                    <div class="grid grid-cols-3 gap-3 pt-4 max-w-lg mx-auto lg:mx-0">
+                        <div class="p-3 sm:p-4 rounded-2xl bg-white/80 border border-slate-200 shadow-sm">
+                            <div class="text-xl sm:text-2xl font-bold text-brand-600">15 Anak</div>
+                            <div class="text-[11px] sm:text-xs text-slate-500 font-medium">Mitra Binaan (10-12 Thn)</div>
+                        </div>
+                        <div class="p-3 sm:p-4 rounded-2xl bg-white/80 border border-slate-200 shadow-sm">
+                            <div class="text-xl sm:text-2xl font-bold text-angel-purple">5 Dimensi</div>
+                            <div class="text-[11px] sm:text-xs text-slate-500 font-medium">The Angel's Flight</div>
+                        </div>
+                        <div class="p-3 sm:p-4 rounded-2xl bg-white/80 border border-slate-200 shadow-sm">
+                            <div class="text-xl sm:text-2xl font-bold text-emerald-600">18 Sesi</div>
+                            <div class="text-[11px] sm:text-xs text-slate-500 font-medium">Pertemuan Bertahap</div>
+                        </div>
+                    </div>
+
+                    <div class="pt-2 flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3">
+                        <a href="#dimensi" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold text-sm shadow-lg shadow-brand-500/20 hover:shadow-brand-500/40 transition-all text-center flex items-center justify-center gap-2">
+                            <span>Jelajahi Skema Program</span>
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </a>
+                        <a href="#mitra" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-semibold text-sm transition-all text-center flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-hand-holding-heart text-brand-500"></i>
+                            <span>Profil Mitra Community</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 relative">
+                    <div class="relative mx-auto max-w-md lg:max-w-none">
+                        <div class="absolute -top-6 -left-6 w-72 h-72 bg-brand-400/20 rounded-full blur-3xl"></div>
+                        <div class="absolute -bottom-6 -right-6 w-72 h-72 bg-angel-purple/20 rounded-full blur-3xl"></div>
+
+                        <div class="relative rounded-3xl p-8 bg-gradient-to-b from-white/90 to-white/70 backdrop-blur-xl border border-slate-200/80 shadow-xl text-center space-y-6">
+                            
+                            <div class="w-48 h-48 mx-auto relative flex items-center justify-center bg-gradient-to-br from-indigo-50 via-sky-50 to-purple-50 rounded-full border border-indigo-100 p-4 shadow-inner">
+                                <svg class="w-full h-full drop-shadow-md" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="wingGradLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" stop-color="#4F46E5" />
+                                            <stop offset="50%" stop-color="#3B82F6" />
+                                            <stop offset="100%" stop-color="#93C5FD" />
+                                        </linearGradient>
+                                        <linearGradient id="wingGradRight" x1="100%" y1="0%" x2="0%" y2="100%">
+                                            <stop offset="0%" stop-color="#4F46E5" />
+                                            <stop offset="50%" stop-color="#3B82F6" />
+                                            <stop offset="100%" stop-color="#93C5FD" />
+                                        </linearGradient>
+                                    </defs>
+                                    <circle cx="100" cy="45" r="12" fill="#3B82F6"/>
+                                    <path d="M 100 125 C 70 90, 20 60, 30 25 C 55 40, 75 70, 100 125 Z" fill="url(#wingGradLeft)"/>
+                                    <path d="M 100 135 C 60 105, 10 75, 20 40 C 45 55, 68 85, 100 135 Z" fill="#93C5FD" fill-opacity="0.6"/>
+                                    <path d="M 100 125 C 130 90, 180 60, 170 25 C 145 40, 125 70, 100 125 Z" fill="url(#wingGradRight)"/>
+                                    <path d="M 100 135 C 140 105, 190 75, 180 40 C 155 55, 132 85, 100 135 Z" fill="#93C5FD" fill-opacity="0.6"/>
+                                    <path d="M 100 80 C 85 62, 55 70, 65 95 C 75 115, 100 130, 100 130 C 100 130, 125 115, 135 95 C 145 70, 115 62, 100 80 Z" fill="#FFFFFF" stroke="#3B82F6" stroke-width="4"/>
+                                    <circle cx="90" cy="92" r="5" fill="#3B82F6"/>
+                                    <circle cx="100" cy="98" r="6" fill="#1D4ED8"/>
+                                    <circle cx="110" cy="92" r="5" fill="#3B82F6"/>
+                                    <path d="M 83 112 C 83 103, 97 103, 97 112 Z" fill="#3B82F6"/>
+                                    <path d="M 92 120 C 92 108, 108 108, 108 120 Z" fill="#1D4ED8"/>
+                                    <path d="M 103 112 C 103 103, 117 103, 117 112 Z" fill="#3B82F6"/>
+                                </svg>
+                            </div>
+
+                            <div>
+                                <h2 class="font-serif text-2xl font-bold text-slate-900 tracking-tight">GOODNIGHT, <span class="italic font-sans text-brand-600">My Angel!</span></h2>
+                                <p class="text-xs text-slate-500 mt-1 font-medium">Universitas Hasanuddin • Komunitas Fatimah Az-Zahra</p>
+                            </div>
+
+                            <div class="pt-2 border-t border-slate-100 flex items-center justify-around text-xs text-slate-600 font-medium">
+                                <span class="flex items-center gap-1.5"><i class="fa-solid fa-location-dot text-brand-500"></i> Pattingalloang</span>
+                                <span class="flex items-center gap-1.5"><i class="fa-solid fa-users text-purple-500"></i> CBPS Framework</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Latar Belakang & Urgensi Section -->
+    <section id="tentang" class="py-16 lg:py-24 bg-white border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-600 bg-brand-50 px-3.5 py-1.5 rounded-full border border-brand-100">BAB 1. PENDAHULUAN & URGENSI</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-4 tracking-tight">
+                    Mengapa Program Ini Sangat Dibutuhkan?
+                </h2>
+                <p class="text-slate-600 mt-3 text-base sm:text-lg">
+                    Kekerasan terhadap anak bukan sekadar fenomena sporadis, melainkan persoalan struktural yang menimbulkan dampak trauma psikososial jangka panjang.
+                </p>
+            </div>
+
+            <!-- Stats Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-brand-300 transition-colors">
+                    <div class="w-12 h-12 rounded-xl bg-red-100 text-red-600 flex items-center justify-center text-xl font-bold mb-4">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <div class="text-3xl font-extrabold text-slate-900">20.278</div>
+                    <div class="text-sm font-semibold text-slate-700 mt-1">Kasus Kekerasan Anak Nasional (2025)</div>
+                    <p class="text-xs text-slate-500 mt-2">Data SIMFONI-PPA menunjukkan pola kekerasan fisik, psikis, dan seksual yang mengkhawatirkan di Indonesia.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-brand-300 transition-colors">
+                    <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl font-bold mb-4">
+                        <i class="fa-solid fa-location-crosshairs"></i>
+                    </div>
+                    <div class="text-3xl font-extrabold text-slate-900">762 Kasus</div>
+                    <div class="text-sm font-semibold text-slate-700 mt-1">Kasus Anak di Kota Makassar (2025)</div>
+                    <p class="text-xs text-slate-500 mt-2">Data DP3A Kota Makassar mencatat ratusan kasus kekerasan anak yang terjadi di ruang publik hingga domestik.</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-brand-300 transition-colors">
+                    <div class="w-12 h-12 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center text-xl font-bold mb-4">
+                        <i class="fa-solid fa-house-chimney-crack"></i>
+                    </div>
+                    <div class="text-3xl font-extrabold text-slate-900">Pattingalloang</div>
+                    <div class="text-sm font-semibold text-slate-700 mt-1">Kecamatan Ujung Tanah</div>
+                    <p class="text-xs text-slate-500 mt-2">Wilayah pesisir rentan di mana kekerasan fisik dan pelecehan sering kali dianggap biasa atau aib yang ditutupi.</p>
+                </div>
+            </div>
+
+            <!-- Problem & Solution Story Card -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+                
+                <div class="p-8 rounded-3xl bg-red-50/60 border border-red-100 flex flex-col justify-between">
+                    <div>
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-red-100 text-red-700 mb-4">
+                            <i class="fa-solid fa-triangle-exclamation"></i> Fenomena & Kondisi Anak Mitra
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Trauma Berlapis & Budaya Permisif</h3>
+                        <ul class="space-y-3 text-sm text-slate-700">
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-xmark text-red-500 mt-1"></i>
+                                <span><strong>Kekerasan Berlapis:</strong> Terjadi di rumah, sekolah, hingga tempat ibadah oleh figur dewasa.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-xmark text-red-500 mt-1"></i>
+                                <span><strong>Penurunan Psikososial:</strong> Anak merasa tidak berharga, pantas disakiti, serta kehilangan <em>sense of safety</em> dan <em>dignity</em>.</span>
+                            </li>
+                            <li class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-circle-xmark text-red-500 mt-1"></i>
+                                <span><strong>Stigma & Ejekan:</strong> Anak yang mencoba bercerita kerap dimusuhi atau diejek teman sebaya.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-red-200/60 text-xs text-red-800 italic">
+                        "Anak-anak tumbuh dengan perasaan bahwa mereka memang pantas diperlakukan kasar dan tidak berhak merasa aman."
+                    </div>
+                </div>
+
+                <div class="p-8 rounded-3xl bg-brand-50/60 border border-brand-100 flex flex-col justify-between">
+                    <div>
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-brand-100 text-brand-700 mb-4">
+                            <i class="fa-solid fa-lightbulb"></i> Solusi Program
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Pendekatan Community-Based Psychosocial Support (CBPS)</h3>
+                        <div class="space-y-3 text-sm text-slate-700">
+                            <p>
+                                <strong>Dignity (Martabat):</strong> Nilai keberhargaan intrinsik sejak lahir yang tidak dapat dicabut oleh perlakuan siapapun.
+                            </p>
+                            <p>
+                                <strong>Sense of Safety:</strong> Kondisi psikologis bebas dari ancaman fisik/emosional dan yakin lingkungan mendukungnya.
+                            </p>
+                            <p class="text-slate-600 bg-white p-3.5 rounded-xl border border-brand-200/80 text-xs leading-relaxed">
+                                Program ini menghadirkan skema <strong>The Angel's Flight</strong> yang menyasar 5 aspek: <em>Afeksi, Kognitif, Psikomotorik, Sosial, dan Spiritual</em> untuk pemulihan menyeluruh.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-brand-200/60 flex items-center justify-between text-xs text-brand-800 font-semibold">
+                        <span><i class="fa-solid fa-check-circle text-emerald-500"></i> Sesuai Tema PKM 2026 Poin 7</span>
+                        <span>18 Sesi Pertemuan</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Program Utama (The Angel's Flight - 5 Dimensi) -->
+    <section id="dimensi" class="py-16 lg:py-24 bg-slate-900 text-white relative overflow-hidden">
+        
+        <div class="absolute top-0 right-0 w-96 h-96 bg-brand-600/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-angel-purple/10 rounded-full blur-3xl"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-400 bg-brand-950/80 px-4 py-1.5 rounded-full border border-brand-800">BAB 3. METODE PELAKSANAAN</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-4 tracking-tight">
+                    Skema Kerja: <span class="text-brand-400">The Angel's Flight</span>
+                </h2>
+                <p class="text-slate-400 mt-3 text-base">
+                    Klik pada setiap dimensi untuk mempelajari modul kegiatan, tujuan psikososial, dan media interaktif yang digunakan.
+                </p>
+            </div>
+
+            <!-- Dimension Selector Tabs -->
+            <div class="flex items-center justify-start md:justify-center gap-2 overflow-x-auto pb-4 mb-8 no-scrollbar">
+                <button onclick="switchDimensi('embrace')" id="btn-embrace" class="dimensi-tab px-5 py-3 rounded-2xl font-semibold text-sm whitespace-nowrap transition-all bg-brand-600 text-white shadow-glow">
+                    <i class="fa-solid fa-heart mr-2"></i> 1. The Angel's Embrace (Afeksi)
+                </button>
+                <button onclick="switchDimensi('mind')" id="btn-mind" class="dimensi-tab px-5 py-3 rounded-2xl font-semibold text-sm whitespace-nowrap transition-all bg-slate-800 text-slate-400 hover:bg-slate-700">
+                    <i class="fa-solid fa-brain mr-2"></i> 2. The Angel's Mind (Kognitif)
+                </button>
+                <button onclick="switchDimensi('wings')" id="btn-wings" class="dimensi-tab px-5 py-3 rounded-2xl font-semibold text-sm whitespace-nowrap transition-all bg-slate-800 text-slate-400 hover:bg-slate-700">
+                    <i class="fa-solid fa-feather mr-2"></i> 3. The Angel's Wings (Psikomotorik)
+                </button>
+                <button onclick="switchDimensi('circle')" id="btn-circle" class="dimensi-tab px-5 py-3 rounded-2xl font-semibold text-sm whitespace-nowrap transition-all bg-slate-800 text-slate-400 hover:bg-slate-700">
+                    <i class="fa-solid fa-users mr-2"></i> 4. The Angel's Circle (Sosial)
+                </button>
+                <button onclick="switchDimensi('glow')" id="btn-glow" class="dimensi-tab px-5 py-3 rounded-2xl font-semibold text-sm whitespace-nowrap transition-all bg-slate-800 text-slate-400 hover:bg-slate-700">
+                    <i class="fa-solid fa-wand-magic-sparkles mr-2"></i> 5. The Angel's Glow (Spiritual)
+                </button>
+            </div>
+
+            <!-- Dimension Content Panels -->
+            <div class="bg-slate-800/80 backdrop-blur-xl rounded-3xl p-6 sm:p-10 border border-slate-700/80 shadow-2xl">
+                
+                <!-- Dimensi 1: Embrace -->
+                <div id="panel-embrace" class="dimensi-panel space-y-6">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-700 pb-6">
+                        <div>
+                            <span class="text-xs font-bold text-brand-400 uppercase tracking-widest">Dimensi Afeksi</span>
+                            <h3 class="text-2xl font-bold text-white mt-1">The Angel's Embrace</h3>
+                            <p class="text-slate-400 text-sm mt-1">Menstabilkan emosional dan menciptakan lingkungan bebas dari ancaman.</p>
+                        </div>
+                        <span class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-brand-500/20 text-brand-300 border border-brand-500/30 self-start md:self-auto">
+                            Fokus: Emotional Stabilization
+                        </span>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="bg-slate-900/90 p-5 rounded-2xl border border-slate-700/60 hover:border-brand-500/50 transition-colors">
+                            <div class="w-10 h-10 rounded-xl bg-brand-500/20 text-brand-400 flex items-center justify-center font-bold mb-3">A</div>
+                            <h4 class="font-bold text-white text-base">Safe Ground</h4>
+                            <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+                                Anak diajak berkeliling area dan memilih posisi duduk paling nyaman serta menggambar tempat aman pilihan mereka.
+                            </p>
+                        </div>
+                        <div class="bg-slate-900/90 p-5 rounded-2xl border border-slate-700/60 hover:border-brand-500/50 transition-colors">
+                            <div class="w-10 h-10 rounded-xl bg-brand-500/20 text-brand-400 flex items-center justify-center font-bold mb-3">B</div>
+                            <h4 class="font-bold text-white text-base">Breathing Shield</h4>
+                            <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+                                Mengenali sinyal alarm tubuh menggunakan <em>body signal card</em> &amp; pelatihan teknik pernapasan perut mandiri.
+                            </p>
+                        </div>
+                        <div class="bg-slate-900/90 p-5 rounded-2xl border border-slate-700/60 hover:border-brand-500/50 transition-colors">
+                            <div class="w-10 h-10 rounded-xl bg-brand-500/20 text-brand-400 flex items-center justify-center font-bold mb-3">C</div>
+                            <h4 class="font-bold text-white text-base">Spinning Emotion</h4>
+                            <p class="text-xs text-slate-400 mt-2 leading-relaxed">
+                                Menggunakan media gasing warna untuk memodelkan bahwa perasaan negatif bersifat sementara dan akan tenang kembali.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dimensi 2: Mind -->
+                <div id="panel-mind" class="dimensi-panel hidden space-y-6">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-700 pb-6">
+                        <div>
+                            <span class="text-xs font-bold text-purple-400 uppercase tracking-widest">Dimensi Kognitif</span>
+                            <h3 class="text-2xl font-bold text-white mt-1">The Angel's Mind</h3>
+                            <p class="text-slate-400 text-sm mt-1">Mengubah narasi dari "korban" menjadi "individu yang berharga dan bermartabat".</p>
+                        </div>
+                        <span class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-purple-500/20 text-purple-300 border border-purple-500/30 self-start md:self-auto">
+                            Fokus: Dignity & Self-Worth
+                        </span>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                        <div class="bg-slate-900/90 p-5 rounded-2xl border border-slate-700/60">
+                            <h4 class="font-bold text-white text-base">My Name Matters</h4>
+                            <p class="text-xs text-slate-400 mt-2">Menghias bintang nama kesukaan dan menempelnya di kain rasi bintang <em>Constellation of Stars</em>.</p>
+                        </div>
+                        <div class="bg-slate-900/90 p-5 rounded-2xl border border-slate-700/60">
+                            <h4 class="font-bold text-white text-base">All Feelings Allowed</h4>
+                            <p class="text-xs text-slate-400 mt-2">Permainan role-play <em>Wheel of Emotion</em> &amp; pemutaran video untuk memvalidasi seluruh jenis emosi.</p>
+                        </div>
+                        <div class="bg-slate-900/90 p-5 rounded-2xl border border-slate-700/60">
+                            <h4 class="font-bold text-white text-base">One Good Thing</h4>
+                            <p class="text-xs text-slate-400 mt-2">Menggambar dan merekam memori positif kecil yang pernah membuat anak tersenyum.</p>
+                        </div>
+                        <div class="bg-slate-900/90 p-5 rounded-2xl border border-slate-700/60">
+                            <h4 class="font-bold text-white text-base">My Story Puzzle</h4>
+                            <p class="text-xs text-slate-400 mt-2">Menyusun puzzle karakter animasi Don sebagai simbol resiliensi dan daya juang.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dimensi 3: Wings -->
+                <div id="panel-wings" class="dimensi-panel hidden space-y-6">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-700 pb-6">
+                        <div>
+                            <span class="text-xs font-bold text-sky-400 uppercase tracking-widest">Dimensi Psikomotorik</span>
+                            <h3 class="text-2xl font-bold text-white mt-1">The Angel's Wings</h3>
+                            <p class="text-slate-400 text-sm mt-1">Melatih keberanian, otonomi tubuh, dan penegakan batasan diri (boundaries).</p>
+                        </div>
+                        <span class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-sky-500/20 text-sky-300 border border-sky-500/30 self-start md:self-auto">
+                            Fokus: Bodily Autonomy
+                        </span>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="bg-slate-900/90 p-5 rounded-2xl border border-slate-700/60">
+                            <h4 class="font-bold text-white text-base">Steps that Matter</h4>
+                            <p class="text-xs text-slate-400 mt-2">Lintasan pos interaktif (Ular Tangga Harapan, Jenga Masa Depan, Temukan Bintangmu).</p>
+                        </div>
+                        <div class="bg-slate-900/90 p-5 rounded-2xl border border-slate-700/60">
+                            <h4 class="font-bold text-white text-base">Let's Play Ludo!</h4>
+                            <p class="text-xs text-slate-400 mt-2">Boardgame Ludo's Action melatih keberanian mengambil keputusan spontan tanpa paksaan.</p>
+                        </div>
+                        <div class="bg-slate-900/90 p-5 rounded-2xl border border-slate-700/60">
+                            <h4 class="font-bold text-white text-base">Setting my Boundaries</h4>
+                            <p class="text-xs text-slate-400 mt-2">Membuat perisai pelindung &amp; gerakan tegas menggunakan anatomi karakter animasi.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dimensi 4: Circle -->
+                <div id="panel-circle" class="dimensi-panel hidden space-y-6">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-700 pb-6">
+                        <div>
+                            <span class="text-xs font-bold text-emerald-400 uppercase tracking-widest">Dimensi Sosial</span>
+                            <h3 class="text-2xl font-bold text-white mt-1">The Angel's Circle</h3>
+                            <p class="text-slate-400 text-sm mt-1">Membangun rasa saling percaya, empati sebaya, dan memutus perasaan terisolasi.</p>
+                        </div>
+                        <span class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 self-start md:self-auto">
+                            Fokus: Social Support Network
+                        </span>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-slate-900/90 p-5 rounded-2xl border border-slate-700/60">
+                            <h4 class="font-bold text-white text-base">The Healing Circle</h4>
+                            <p class="text-xs text-slate-400 mt-2">Menulis pesan motivasi anonim, menerbangkan pesawat kertas bersama, dan dialog terbuka.</p>
+                        </div>
+                        <div class="bg-slate-900/90 p-5 rounded-2xl border border-slate-700/60">
+                            <h4 class="font-bold text-white text-base">Let It Fly</h4>
+                            <p class="text-xs text-slate-400 mt-2">Menuliskan beban yang ingin dilepaskan dan harapan pada surat yang diikat pada balon helium.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dimensi 5: Glow -->
+                <div id="panel-glow" class="dimensi-panel hidden space-y-6">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-slate-700 pb-6">
+                        <div>
+                            <span class="text-xs font-bold text-amber-400 uppercase tracking-widest">Dimensi Spiritual &amp; Orientasi Masa Depan</span>
+                            <h3 class="text-2xl font-bold text-white mt-1">The Angel's Glow</h3>
+                            <p class="text-slate-400 text-sm mt-1">Memaknai pengalaman, membangun resiliensi, dan diseminasi bersama keluarga.</p>
+                        </div>
+                        <span class="px-3.5 py-1.5 rounded-full text-xs font-bold bg-amber-500/20 text-amber-300 border border-amber-500/30 self-start md:self-auto">
+                            Fokus: Post-Traumatic Growth
+                        </span>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="bg-slate-900/90 p-5 rounded-2xl border border-slate-700/60">
+                            <h4 class="font-bold text-white text-base">Let's Dreaming Angel!</h4>
+                            <p class="text-xs text-slate-400 mt-2">Penyusunan menara balok harapan &amp; pembuatan mini vision board langkah konkret masa depan.</p>
+                        </div>
+                        <div class="bg-slate-900/90 p-5 rounded-2xl border border-slate-700/60">
+                            <h4 class="font-bold text-white text-base">Goodnight, My Angel! (Diseminasi)</h4>
+                            <p class="text-xs text-slate-400 mt-2">Kilas balik kegiatan bersama orang tua, rekonsiliasi hangat pelukan kasih sayang, serta penyebaran flyer barcode.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Informasi Mitra & Lokasi -->
+    <section id="mitra" class="py-16 lg:py-24 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-600 bg-brand-100 px-3.5 py-1.5 rounded-full">BAB 2. MITRA SASARAN</span>
+                    <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">Komunitas Fatimah Az-Zahra</h2>
+                    <p class="text-slate-600 leading-relaxed text-sm sm:text-base">
+                        Komunitas Fatimah Az-Zahra merupakan wadah advokasi serta edukasi hak dasar dan perlindungan hukum bagi anak, perempuan, lansia, dan penyandang disabilitas di wilayah pesisir Pattingalloang, Kota Makassar.
+                    </p>
+
+                    <div class="space-y-3 bg-white p-6 rounded-2xl border border-slate-200 shadow-sm text-sm">
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-location-dot text-brand-600 mt-1"></i>
+                            <div>
+                                <strong class="text-slate-900 block">Alamat Mitra:</strong>
+                                <span class="text-slate-600">Jl. Barukang III No.3, Kelurahan Pattingalloang, Kecamatan Ujung Tanah, Kota Makassar, Sulawesi Selatan.</span>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 pt-2 border-t border-slate-100">
+                            <i class="fa-solid fa-users-between-lines text-brand-600 mt-1"></i>
+                            <div>
+                                <strong class="text-slate-900 block">Sasaran Program:</strong>
+                                <span class="text-slate-600">15 Anak Korban Kekerasan Binaan (Usia 10 - 12 Tahun).</span>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3 pt-2 border-t border-slate-100">
+                            <i class="fa-solid fa-user-tie text-brand-600 mt-1"></i>
+                            <div>
+                                <strong class="text-slate-900 block">Pimpinan Mitra:</strong>
+                                <span class="text-slate-600">Ibu Nuraeni / Ibu Eni</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="p-4 rounded-xl bg-amber-50 border border-amber-200 text-amber-900 text-xs leading-relaxed">
+                        <i class="fa-solid fa-circle-info mr-1 text-amber-600"></i>
+                        <strong>Sinergi Kemitraan:</strong> Mitra menyediakan fasilitas tempat dan koordinasi sasaran anak, sementara tim pengabdi menyalurkan modul intervensi CBPS, alat peraga, dan penguatan advokasi.
+                    </div>
+                </div>
+
+                <div class="lg:col-span-6">
+                    <div class="rounded-3xl bg-white p-4 border border-slate-200 shadow-lg space-y-4">
+                        <div class="relative h-64 sm:h-80 rounded-2xl overflow-hidden bg-slate-900 flex flex-col items-center justify-center p-6 text-center text-white">
+                            <!-- High aesthetic custom vector map card -->
+                            <div class="w-16 h-16 rounded-full bg-brand-500/20 text-brand-400 flex items-center justify-center text-3xl mb-3 border border-brand-500/30">
+                                <i class="fa-solid fa-map-location-dot"></i>
+                            </div>
+                            <h4 class="font-bold text-lg">Peta Lokasi Pattingalloang</h4>
+                            <p class="text-xs text-slate-300 mt-1">Kec. Ujung Tanah, Kota Makassar, Sulawesi Selatan</p>
+                            <div class="mt-4 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-800 text-xs text-sky-400 border border-slate-700">
+                                <i class="fa-solid fa-route"></i>
+                                <span>± 13.6 km dari Universitas Hasanuddin (33 Menit)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Publikasi Kegiatan -->
+    <section id="publikasi" class="py-16 lg:py-24 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-600 bg-brand-50 px-3 py-1 rounded-full border border-brand-100">DOKUMENTASI & MEDIA</span>
+                    <h2 class="text-3xl font-extrabold text-slate-900 mt-3 tracking-tight">Publikasi Kegiatan</h2>
+                    <p class="text-slate-600 text-sm mt-1">Dokumentasi pelaksanaan 18 sesi pertemuan dan update berkala dari lapangan.</p>
+                </div>
+                <div class="mt-4 md:mt-0 flex items-center gap-2">
+                    <span class="text-xs font-medium text-slate-500">Filter Status:</span>
+                    <select id="pubFilter" onchange="filterPublikasi()" class="text-xs font-semibold bg-slate-100 border border-slate-300 rounded-xl px-3 py-2 text-slate-700 focus:outline-none">
+                        <option value="all">Semua Publikasi</option>
+                        <option value="persiapan">Tahap Persiapan</option>
+                        <option value="pelaksanaan">Pelaksanaan Program</option>
+                        <option value="media">Media Sosial & Press</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Publications Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8" id="pubContainer">
+                
+                <div class="pub-card persiapan bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 hover:shadow-md transition-all">
+                    <div class="relative h-48 bg-gradient-to-br from-slate-800 to-indigo-950 p-6 flex flex-col justify-end text-white">
+                        <i class="fa-solid fa-handshake text-4xl text-brand-400 absolute top-4 right-4 opacity-40"></i>
+                        <span class="bg-brand-600 text-white text-[10px] font-bold uppercase px-2.5 py-1 rounded-md self-start mb-2">Persiapan</span>
+                        <h4 class="font-bold text-sm text-white">Observasi &amp; Penjajakan Mitra</h4>
+                    </div>
+                    <div class="p-5">
+                        <div class="text-xs text-slate-400 mb-1"><i class="fa-regular fa-calendar mr-1"></i> Maret 2026</div>
+                        <h3 class="font-bold text-slate-900 text-base">Pertemuan Awal Komunitas</h3>
+                        <p class="text-xs text-slate-600 mt-2 line-clamp-2">Wawancara mendalam bersama pimpinan Komunitas Fatimah Az-Zahra untuk identifikasi kebutuhan anak korban kekerasan.</p>
+                    </div>
+                </div>
+
+                <div class="pub-card pelaksanaan bg-slate-50 rounded-2xl overflow-hidden border border-slate-200 hover:shadow-md transition-all">
+                    <div class="relative h-48 bg-gradient-to-br from-slate-800 to-emerald-950 p-6 flex flex-col justify-end text-white">
+                        <i class="fa-solid fa-comments text-4xl text-emerald-400 absolute top-4 right-4 opacity-40"></i>
+                        <span class="bg-emerald-600 text-white text-[10px] font-bold uppercase px-2.5 py-1 rounded-md self-start mb-2">Pelaksanaan</span>
+                        <h4 class="font-bold text-sm text-white">Sesi A Safe Hello</h4>
+                    </div>
+                    <div class="p-5">
+                        <div class="text-xs text-slate-400 mb-1"><i class="fa-regular fa-calendar mr-1"></i> Minggu I - Bulan 1</div>
+                        <h3 class="font-bold text-slate-900 text-base">Ice Breaking &amp; Baseline Assessment</h3>
+                        <p class="text-xs text-slate-600 mt-2 line-clamp-2">Permainan interaktif 'Here I Am' dan pengukuran awal kondisi psikososial anak menggunakan Rosenberg Self-Esteem Scale & NPSS.</p>
+                    </div>
+                </div>
+
+                <div class="pub-card media bg-slate-50 rounded-2xl overflow-hidden border border-dashed border-slate-300 flex flex-col items-center justify-center p-8 text-center min-h-[300px]">
+                    <div class="w-12 h-12 rounded-full bg-brand-50 text-brand-600 flex items-center justify-center text-xl mb-3">
+                        <i class="fa-solid fa-plus"></i>
+                    </div>
+                    <h3 class="font-bold text-slate-700 text-sm">Update Publikasi Mendatang</h3>
+                    <p class="text-xs text-slate-500 mt-1 max-w-xs">Bagian ini disiapkan untuk menerima unggahan foto kegiatan, video reels Instagram, dan kabar press release terbaru.</p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Materi Edukasi Section -->
+    <section id="materi" class="py-16 lg:py-24 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-600 bg-brand-100 px-3.5 py-1.5 rounded-full">EDUKASI & SUMBER DUKUNGAN</span>
+                <h2 class="text-3xl font-extrabold text-slate-900 mt-4 tracking-tight">Materi Edukasi &amp; Modul Intervensi</h2>
+                <p class="text-slate-600 mt-3 text-sm sm:text-base">
+                    Materi dan panduan yang dapat diakses oleh mitra, relawan, dan masyarakat umum untuk edukasi pemulihan trauma anak.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between hover:border-brand-300 transition-colors">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-indigo-50 text-indigo-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-book-bookmark"></i>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-lg">Buku Pedoman Mitra</h3>
+                        <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                            Panduan praktis pendampingan psikososial berbasis komunitas bagi Komunitas Fatimah Az-Zahra dan mentor sebaya (The Angel Squad).
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-[11px] font-semibold text-slate-400">PDF • Dokumen Resmi</span>
+                        <button onclick="showInfoToast('Buku pedoman mitra sedang ditinjau dan siap diunduh saat diseminasi.')" class="text-xs font-bold text-brand-600 hover:text-brand-800">
+                            Unduh File <i class="fa-solid fa-download ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between hover:border-brand-300 transition-colors">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-video"></i>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-lg">Video Edukasi Anti Kekerasan</h3>
+                        <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                            Video animasi interaktif penjelasan hak anak, pengenalan batasan tubuh (boundaries), serta cara melapor tanpa rasa takut.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-[11px] font-semibold text-slate-400">Video MP4 • Barcode Ready</span>
+                        <button onclick="showInfoToast('Video edukasi akan diunggah setelah sesi diseminasi program.')" class="text-xs font-bold text-brand-600 hover:text-brand-800">
+                            Tonton Video <i class="fa-solid fa-play ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-slate-200 shadow-sm flex flex-col justify-between hover:border-brand-300 transition-colors">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center text-xl mb-4">
+                            <i class="fa-solid fa-note-sticky"></i>
+                        </div>
+                        <h3 class="font-bold text-slate-900 text-lg">Flyer Campaign &amp; Barcode</h3>
+                        <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                            Media informasi pencegahan stigma anak korban kekerasan yang disebar di titik-titik strategis Kelurahan Pattingalloang.
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-slate-100 flex items-center justify-between">
+                        <span class="text-[11px] font-semibold text-slate-400">Infografis Print</span>
+                        <button onclick="showInfoToast('Flyer edukasi dalam tahap pencetakan 50 eksemplar.')" class="text-xs font-bold text-brand-600 hover:text-brand-800">
+                            Lihat Preview <i class="fa-solid fa-eye ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Luaran & Keberlanjutan Program -->
+    <section id="luaran" class="py-16 lg:py-24 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+                
+                <div class="lg:col-span-5 space-y-6">
+                    <span class="text-xs font-bold uppercase tracking-widest text-brand-600 bg-brand-50 px-3.5 py-1.5 rounded-full">LUARAN YANG DITARGETKAN</span>
+                    <h2 class="text-3xl font-extrabold text-slate-900 tracking-tight">Hasil &amp; Luaran Program</h2>
+                    <p class="text-slate-600 text-sm leading-relaxed">
+                        Sesuai pedoman PKM-PM 2026, luaran program Goodnight, My Angel! meliputi perangkat administratif formal dan media edukasi publik.
+                    </p>
+
+                    <div class="space-y-3">
+                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex items-center gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-brand-600 text-white flex items-center justify-center font-bold text-xs">1</div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">Laporan Kemajuan &amp; Akhir</h4>
+                                <p class="text-[11px] text-slate-500">Pencatatan logbook, evaluasi berkala, &amp; laporan komprehensif</p>
+                            </div>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex items-center gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-brand-600 text-white flex items-center justify-center font-bold text-xs">2</div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">Artikel Ilmiah &amp; Publikasi</h4>
+                                <p class="text-[11px] text-slate-500">Publikasi jurnal ilmiah bereputasi nasional &amp; prosiding</p>
+                            </div>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex items-center gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-brand-600 text-white flex items-center justify-center font-bold text-xs">3</div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">Buku Pedoman &amp; Media Edukasi</h4>
+                                <p class="text-[11px] text-slate-500">Modul mitra, video edukasi, &amp; flyer ber-QR code</p>
+                            </div>
+                        </div>
+                        <div class="p-4 rounded-xl bg-slate-50 border border-slate-200 flex items-center gap-3">
+                            <div class="w-8 h-8 rounded-lg bg-brand-600 text-white flex items-center justify-center font-bold text-xs">4</div>
+                            <div>
+                                <h4 class="font-bold text-slate-900 text-sm">Akun Media Sosial &amp; Website Akses</h4>
+                                <p class="text-[11px] text-slate-500">Portal diseminasi publik &amp; dokumentasi transparan</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 bg-gradient-to-br from-brand-900 to-indigo-950 rounded-3xl p-8 text-white flex flex-col justify-between shadow-xl">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-widest text-brand-300 bg-brand-800/60 px-3 py-1 rounded-full border border-brand-700">KEBERLANJUTAN PROGRAM</span>
+                        <h3 class="text-2xl font-bold mt-4">Kemandirian Mitra melalui The Angel Squad</h3>
+                        <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+                            Agar dampak program bersifat jangka panjang, dibentuk <strong>The Angel Squad</strong> yang terdiri dari mentor lokal di Komunitas Fatimah Az-Zahra. Mereka dibekali buku pedoman untuk melanjutkan sesi pendampingan secara mandiri pasca-intervensi PKM.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4 mt-8 pt-6 border-t border-indigo-800/60 text-xs">
+                        <div class="bg-indigo-900/50 p-4 rounded-xl border border-indigo-700/50">
+                            <div class="font-bold text-brand-300 mb-1"><i class="fa-solid fa-graduation-cap mr-1"></i> Pelatihan Mentor</div>
+                            <div class="text-slate-300">Transfer knowledge dan sertifikasi pendamping sebaya.</div>
+                        </div>
+                        <div class="bg-indigo-900/50 p-4 rounded-xl border border-indigo-700/50">
+                            <div class="font-bold text-emerald-300 mb-1"><i class="fa-solid fa-network-wired mr-1"></i> Jejaring Rujukan</div>
+                            <div class="text-slate-300">Koneksi langsung ke DP3A &amp; Lembaga Perlindungan Anak.</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Section Pusat Link Akses & Media Hub -->
+    <section id="link-akses" class="py-16 lg:py-24 bg-gradient-to-b from-slate-900 via-indigo-950 to-slate-900 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-400 bg-brand-900/80 px-4 py-1.5 rounded-full border border-brand-700">PUSAT AKSES &amp; DISEMINASI</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-4 tracking-tight">
+                    Link Akses Resmi &amp; Hub Informasi
+                </h2>
+                <p class="text-slate-300 mt-3 text-base">
+                    Gunakan tautan resmi di bawah ini untuk mengakses portal website, mengunduh berkas modul, memindai QR Code, dan terhubung dengan media sosial program PKM-PM 2026.
+                </p>
+            </div>
+
+            <!-- Link Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+                
+                <!-- Main Website Access Card -->
+                <div class="bg-slate-800/90 rounded-2xl p-6 border border-brand-500/30 hover:border-brand-400 transition-all shadow-lg flex flex-col justify-between group">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-brand-600/30 text-brand-400 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-globe"></i>
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-brand-400">Website Resmi</span>
+                        <h3 class="text-xl font-bold text-white mt-1">Portal Main Landing Page</h3>
+                        <p class="text-xs text-slate-300 mt-2 leading-relaxed">
+                            Akses halaman lengkap website interaktif Goodnight, My Angel! untuk menyimak profil, 5 dimensi program, dan laporan kegiatan.
+                        </p>
+                        
+                        <div class="mt-4 p-2.5 rounded-xl bg-slate-900 border border-slate-700 flex items-center justify-between">
+                            <span id="websiteUrlText" class="text-xs font-mono text-brand-300 truncate mr-2">https://goodnightmyangel!.com</span>
+                            <button onclick="copyWebsiteUrl()" class="px-3 py-1.5 rounded-lg bg-brand-600 hover:bg-brand-500 text-white font-semibold text-xs transition-colors flex items-center gap-1.5 shrink-0">
+                                <i class="fa-regular fa-copy"></i>
+                                <span>Salin</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-4 border-t border-slate-700/80 flex items-center justify-between">
+                        <button onclick="openShareModal()" class="text-xs font-bold text-brand-400 hover:text-brand-300 flex items-center gap-1">
+                            <i class="fa-solid fa-qrcode"></i> Tampilkan QR Code
+                        </button>
+                        <span class="text-[10px] text-emerald-400 font-semibold"><i class="fa-solid fa-circle-check"></i> Aktif</span>
+                    </div>
+                </div>
+
+                <!-- Google Drive & Repository Access Card -->
+                <div class="bg-slate-800/90 rounded-2xl p-6 border border-slate-700/80 hover:border-purple-400 transition-all shadow-lg flex flex-col justify-between group">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-purple-600/30 text-purple-400 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-folder-open"></i>
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-purple-400">Google Drive Repository</span>
+                        <h3 class="text-xl font-bold text-white mt-1">Berkas Modul &amp; Perangkat</h3>
+                        <p class="text-xs text-slate-300 mt-2 leading-relaxed">
+                            Akses penyimpanan awan untuk mengunduh Modul CBPS, Buku Pedoman Mitra Fatimah Az-Zahra, Instrumen Evaluasi, dan Banner.
+                        </p>
+
+                        <div class="mt-4 p-2.5 rounded-xl bg-slate-900 border border-slate-700 flex items-center justify-between">
+                            <span class="text-xs font-mono text-purple-300 truncate mr-2">drive.google.com/pkm-pm-angel</span>
+                            <a href="https://drive.google.com" target="_blank" rel="noopener" class="px-3 py-1.5 rounded-lg bg-purple-600 hover:bg-purple-500 text-white font-semibold text-xs transition-colors flex items-center gap-1.5 shrink-0">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                                <span>Buka Drive</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-4 border-t border-slate-700/80 flex items-center justify-between">
+                        <span class="text-xs text-slate-400">PDF, MP4, PPTX, DOCX</span>
+                        <span class="text-[10px] text-amber-400 font-semibold"><i class="fa-solid fa-lock-open"></i> Akses Publik</span>
+                    </div>
+                </div>
+
+                <!-- Social Media & Contact Card -->
+                <div class="bg-slate-800/90 rounded-2xl p-6 border border-slate-700/80 hover:border-sky-400 transition-all shadow-lg flex flex-col justify-between group">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-sky-600/30 text-sky-400 flex items-center justify-center text-xl mb-4 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-hashtag"></i>
+                        </div>
+                        <span class="text-[11px] font-bold uppercase tracking-wider text-sky-400">Media Sosial &amp; Contact</span>
+                        <h3 class="text-xl font-bold text-white mt-1">Jejaring Informasi Publik</h3>
+                        <p class="text-xs text-slate-300 mt-2 leading-relaxed">
+                            Ikuti kabar terbaru pelaksanaan 18 sesi kegiatan dan terhubung langsung dengan tim pengabdi Unhas.
+                        </p>
+
+                        <div class="mt-4 space-y-2">
+                            <a href="https://instagram.com" target="_blank" class="flex items-center justify-between p-2 rounded-xl bg-slate-900 hover:bg-slate-700 transition-colors text-xs text-slate-200">
+                                <span class="flex items-center gap-2"><i class="fa-brands fa-instagram text-pink-400 text-base"></i> @goodnightmyangel.pkm</span>
+                                <i class="fa-solid fa-chevron-right text-[10px] text-slate-500"></i>
+                            </a>
+                            <a href="https://tiktok.com" target="_blank" class="flex items-center justify-between p-2 rounded-xl bg-slate-900 hover:bg-slate-700 transition-colors text-xs text-slate-200">
+                                <span class="flex items-center gap-2"><i class="fa-brands fa-tiktok text-cyan-400 text-base"></i> @goodnightmyangel_pkm</span>
+                                <i class="fa-solid fa-chevron-right text-[10px] text-slate-500"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-4 border-t border-slate-700/80 flex items-center justify-between">
+                        <a href="https://wa.me/6281234567890?text=Halo%20Tim%20PKM-PM%20Goodnight%20My%20Angel" target="_blank" class="text-xs font-bold text-emerald-400 hover:text-emerald-300 flex items-center gap-1.5">
+                            <i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp Hotline
+                        </a>
+                        <span class="text-[10px] text-slate-400">Respon Cepat</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Quick Action Links Bar -->
+            <div class="bg-gradient-to-r from-brand-900/80 via-slate-800 to-purple-900/80 p-6 rounded-3xl border border-slate-700 text-center flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="text-left">
+                    <h4 class="font-bold text-white text-base">Butuh Tautan Akses Khusus untuk Presentasi / Diseminasi?</h4>
+                    <p class="text-xs text-slate-300 mt-1">Unduh Ringkasan Poster, Flyer Barcode, atau buat tautan pendek instan.</p>
+                </div>
+                <div class="flex items-center gap-3 shrink-0">
+                    <button onclick="copyWebsiteUrl()" class="px-5 py-2.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-semibold text-xs transition-all shadow-md flex items-center gap-2">
+                        <i class="fa-solid fa-link"></i> Salin Link Website
+                    </button>
+                    <button onclick="openShareModal()" class="px-5 py-2.5 rounded-xl bg-white text-slate-900 hover:bg-slate-100 font-semibold text-xs transition-all shadow-md flex items-center gap-2">
+                        <i class="fa-solid fa-qrcode text-brand-600"></i> Kode QR Akses
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Tim Pengabdi Section -->
+    <section id="tim" class="py-16 lg:py-24 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-xs font-bold uppercase tracking-widest text-brand-600 bg-brand-50 px-3.5 py-1.5 rounded-full border border-brand-100">TIM PELAKSANA PKM-PM</span>
+                <h2 class="text-3xl font-extrabold text-slate-900 mt-4 tracking-tight">Tim Pengabdi Universitas Hasanuddin</h2>
+                <p class="text-slate-600 text-sm sm:text-base mt-2">Kolaborasi lintas disiplin ilmu untuk mewujudkan intervensi psikososial yang komprehensif.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 text-center hover:border-brand-300 transition-all">
+                    <div class="w-20 h-20 mx-auto rounded-full bg-gradient-to-tr from-brand-600 to-indigo-600 text-white flex items-center justify-center font-bold text-2xl mb-4 shadow-md">
+                        <i class="fa-solid fa-user-graduate"></i>
+                    </div>
+                    <h4 class="font-bold text-slate-900 text-base">Ketua Tim</h4>
+                    <p class="text-xs text-brand-600 font-semibold mt-0.5">Mahasiswa Psikologi</p>
+                    <p class="text-xs text-slate-500 mt-2">Penyusun Kerangka Kerja CBPS &amp; Evaluator Psikososial</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 text-center hover:border-brand-300 transition-all">
+                    <div class="w-20 h-20 mx-auto rounded-full bg-gradient-to-tr from-purple-600 to-pink-600 text-white flex items-center justify-center font-bold text-2xl mb-4 shadow-md">
+                        <i class="fa-solid fa-user-gear"></i>
+                    </div>
+                    <h4 class="font-bold text-slate-900 text-base">Anggota Tim 1</h4>
+                    <p class="text-xs text-purple-600 font-semibold mt-0.5">Mahasiswa Kesehatan Masyarakat</p>
+                    <p class="text-xs text-slate-500 mt-2">Penanggung Jawab Lapangan &amp; Pemetaan Komunitas</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 text-center hover:border-brand-300 transition-all">
+                    <div class="w-20 h-20 mx-auto rounded-full bg-gradient-to-tr from-sky-600 to-blue-600 text-white flex items-center justify-center font-bold text-2xl mb-4 shadow-md">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+                    <h4 class="font-bold text-slate-900 text-base">Anggota Tim 2</h4>
+                    <p class="text-xs text-sky-600 font-semibold mt-0.5">Mahasiswa Ilmu Komunikasi / IT</p>
+                    <p class="text-xs text-slate-500 mt-2">Pengembang Website &amp; Desainer Media Edukasi</p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 text-center hover:border-brand-300 transition-all">
+                    <div class="w-20 h-20 mx-auto rounded-full bg-gradient-to-tr from-emerald-600 to-teal-600 text-white flex items-center justify-center font-bold text-2xl mb-4 shadow-md">
+                        <i class="fa-solid fa-chalkboard-user"></i>
+                    </div>
+                    <h4 class="font-bold text-slate-900 text-base">Dosen Pendamping</h4>
+                    <p class="text-xs text-emerald-600 font-semibold mt-0.5">Universitas Hasanuddin</p>
+                    <p class="text-xs text-slate-500 mt-2">Pembimbing Substantif &amp; Supervisi Etika Pengabdian</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-400 py-12 border-t border-slate-800 text-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-12 border-b border-slate-800">
+                <div class="md:col-span-5 space-y-3">
+                    <div class="flex items-center gap-3">
+                        <div class="w-8 h-8 rounded-xl bg-brand-600 text-white flex items-center justify-center font-bold">
+                            <i class="fa-solid fa-shield-heart text-sm"></i>
+                        </div>
+                        <span class="font-serif font-bold text-lg text-white">Goodnight, <span class="text-brand-400 font-sans italic">My Angel!</span></span>
+                    </div>
+                    <p class="text-slate-400 leading-relaxed max-w-sm">
+                        Program Kreativitas Mahasiswa Pengabdian Kepada Masyarakat (PKM-PM) 2026. Universitas Hasanuddin bekerjasama dengan Komunitas Fatimah Az-Zahra Pattingalloang.
+                    </p>
+                </div>
+
+                <div class="md:col-span-3 space-y-2">
+                    <h5 class="font-bold text-white text-sm">Tautan Cepat</h5>
+                    <ul class="space-y-1.5">
+                        <li><a href="#tentang" class="hover:text-white transition-colors">Latar Belakang</a></li>
+                        <li><a href="#dimensi" class="hover:text-white transition-colors">5 Dimensi Intervensi</a></li>
+                        <li><a href="#mitra" class="hover:text-white transition-colors">Komunitas Mitra</a></li>
+                        <li><a href="#link-akses" class="hover:text-white transition-colors">Pusat Link Akses &amp; QR</a></li>
+                    </ul>
+                </div>
+
+                <div class="md:col-span-4 space-y-2">
+                    <h5 class="font-bold text-white text-sm">Kontak &amp; Sekretariat</h5>
+                    <p class="text-slate-400">Kampus Unhas Tamalanrea, Jl. Perintis Kemerdekaan KM.10, Makassar, Sulawesi Selatan.</p>
+                    <p class="text-brand-400 font-semibold"><i class="fa-regular fa-envelope mr-1"></i> pkm.goodnightmyangel@unhas.ac.id</p>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-slate-500 gap-4">
+                <p>© 2026 Tim PKM-PM Goodnight, My Angel! • Universitas Hasanuddin. All rights reserved.</p>
+                <div class="flex items-center gap-4">
+                    <button onclick="copyWebsiteUrl()" class="hover:text-white transition-colors">Salin Link Akses</button>
+                    <button onclick="openShareModal()" class="hover:text-white transition-colors">QR Code</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Relaksasi Ruang Aman (Breathing Exercise) -->
+    <div id="breathingModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-8 max-w-md w-full text-center text-white relative shadow-2xl">
+            <button onclick="closeBreathingModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white text-lg p-2">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="w-16 h-16 rounded-full bg-brand-500/20 text-brand-400 flex items-center justify-center text-2xl mx-auto mb-4 border border-brand-500/30">
+                <i class="fa-solid fa-wind"></i>
+            </div>
+            <h3 class="text-2xl font-bold text-white">Latihan Pernapasan Relaksasi</h3>
+            <p class="text-xs text-slate-400 mt-1">Teknik penenangan mandiri (Breathing Shield) dari Dimensi Afeksi.</p>
+
+            <div class="my-8 relative flex items-center justify-center">
+                <div id="breathCircle" class="w-36 h-36 rounded-full bg-gradient-to-tr from-brand-600 to-indigo-500 flex items-center justify-center shadow-glow transition-all duration-1000 transform scale-90">
+                    <span id="breathText" class="text-sm font-bold tracking-widest uppercase text-white">Tarik Napas</span>
+                </div>
+            </div>
+
+            <p id="breathSubtext" class="text-xs text-brand-300 font-medium">Hirup udara pelan-pelan melalui hidung...</p>
+
+            <button onclick="toggleBreathingAnimation()" id="breathStartBtn" class="mt-6 w-full py-3 rounded-xl bg-brand-600 hover:bg-brand-500 text-white font-bold text-xs uppercase tracking-wider transition-colors shadow-md">
+                Mulai Latihan (4 Detik)
+            </button>
+        </div>
+    </div>
+
+    <!-- Modal Bagikan & QR Code Akses -->
+    <div id="shareModal" class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl p-6 sm:p-8 max-w-md w-full text-center relative shadow-2xl">
+            <button onclick="closeShareModal()" class="absolute top-4 right-4 text-slate-400 hover:text-slate-700 text-lg p-2">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            
+            <div class="w-12 h-12 rounded-2xl bg-brand-100 text-brand-600 flex items-center justify-center text-xl mx-auto mb-3">
+                <i class="fa-solid fa-qrcode"></i>
+            </div>
+            
+            <h3 class="text-xl font-bold text-slate-900">Kode QR &amp; Bagikan Akses</h3>
+            <p class="text-xs text-slate-500 mt-1">Pindai QR Code di bawah untuk membuka website di ponsel secara langsung.</p>
+
+            <!-- Container Generator QR Code -->
+            <div class="my-6 p-4 rounded-2xl bg-slate-50 border border-slate-200 flex flex-col items-center justify-center">
+                <div id="qrcode" class="p-2 bg-white rounded-xl shadow-sm"></div>
+                <p class="text-[11px] font-mono text-slate-500 mt-3 truncate max-w-xs" id="modalUrlDisplay">https://goodnightmyangel!.com</p>
+            </div>
+
+            <div class="grid grid-cols-4 gap-2 mb-4">
+                <button onclick="shareToWA()" class="p-3 rounded-xl bg-emerald-50 text-emerald-600 hover:bg-emerald-100 transition-colors flex flex-col items-center gap-1">
+                    <i class="fa-brands fa-whatsapp text-xl"></i>
+                    <span class="text-[10px] font-semibold">WhatsApp</span>
+                </button>
+                <button onclick="shareToFB()" class="p-3 rounded-xl bg-blue-50 text-blue-600 hover:bg-blue-100 transition-colors flex flex-col items-center gap-1">
+                    <i class="fa-brands fa-facebook text-xl"></i>
+                    <span class="text-[10px] font-semibold">Facebook</span>
+                </button>
+                <button onclick="shareToTW()" class="p-3 rounded-xl bg-slate-100 text-slate-800 hover:bg-slate-200 transition-colors flex flex-col items-center gap-1">
+                    <i class="fa-brands fa-x-twitter text-xl"></i>
+                    <span class="text-[10px] font-semibold">X / Twitter</span>
+                </button>
+                <button onclick="copyWebsiteUrl()" class="p-3 rounded-xl bg-brand-50 text-brand-600 hover:bg-brand-100 transition-colors flex flex-col items-center gap-1">
+                    <i class="fa-regular fa-copy text-xl"></i>
+                    <span class="text-[10px] font-semibold">Salin Link</span>
+                </button>
+            </div>
+
+            <button onclick="copyWebsiteUrl()" class="w-full py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-xs uppercase tracking-wider transition-colors shadow-md">
+                <i class="fa-solid fa-link mr-1"></i> Salin Tautan Akses Website
+            </button>
+        </div>
+    </div>
+
+    <!-- Toast Notification element -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 hidden bg-slate-900 text-white px-5 py-3.5 rounded-2xl shadow-2xl border border-slate-700 flex items-center gap-3 text-xs font-semibold transform transition-all duration-300">
+        <i class="fa-solid fa-circle-check text-emerald-400 text-base" id="toastIcon"></i>
+        <span id="toastMessage">Tautan berhasil disalin ke clipboard!</span>
+    </div>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const menuIcon = document.getElementById('menuIcon');
+
+        if (mobileMenuBtn) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+                if (mobileMenu.classList.contains('hidden')) {
+                    menuIcon.className = 'fa-solid fa-bars text-xl';
+                } else {
+                    menuIcon.className = 'fa-solid fa-xmark text-xl';
+                }
+            });
+        }
+
+        // Dimension Tabs Switching Logic
+        function switchDimensi(tab) {
+            const panels = document.querySelectorAll('.dimensi-panel');
+            const buttons = document.querySelectorAll('.dimensi-tab');
+
+            panels.forEach(p => p.classList.add('hidden'));
+            buttons.forEach(b => {
+                b.className = 'dimensi-tab px-5 py-3 rounded-2xl font-semibold text-sm whitespace-nowrap transition-all bg-slate-800 text-slate-400 hover:bg-slate-700';
+            });
+
+            const activePanel = document.getElementById(`panel-${tab}`);
+            const activeBtn = document.getElementById(`btn-${tab}`);
+
+            if (activePanel) activePanel.classList.remove('hidden');
+            if (activeBtn) {
+                activeBtn.className = 'dimensi-tab px-5 py-3 rounded-2xl font-semibold text-sm whitespace-nowrap transition-all bg-brand-600 text-white shadow-glow';
+            }
+        }
+
+        // Publikasi Filter
+        function filterPublikasi() {
+            const val = document.getElementById('pubFilter').value;
+            const cards = document.querySelectorAll('.pub-card');
+
+            cards.forEach(card => {
+                if (val === 'all') {
+                    card.style.display = 'flex';
+                } else if (card.classList.contains(val)) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        // Toast Notification System
+        function showInfoToast(msg) {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toastMessage');
+            if (toast && toastMsg) {
+                toastMsg.innerText = msg;
+                toast.classList.remove('hidden');
+                toast.classList.add('flex');
+                setTimeout(() => {
+                    toast.classList.add('hidden');
+                    toast.classList.remove('flex');
+                }, 3500);
+            }
+        }
+
+        // Copy Website URL function
+        function copyWebsiteUrl() {
+            const currentUrl = window.location.href.includes('http') ? window.location.href : 'https://goodnightmyangel!.com';
+            
+            // Clipboard copy with iframe safety fallback
+            const dummy = document.createElement('input');
+            document.body.appendChild(dummy);
+            dummy.value = currentUrl;
+            dummy.select();
+            document.execCommand('copy');
+            document.body.removeChild(dummy);
+
+            showInfoToast('Tautan akses https://goodnightmyangel!.com berhasil disalin!');
+        }
+
+        // QR Code Modal Generator Logic
+        let qrCodeInstance = null;
+        function openShareModal() {
+            const modal = document.getElementById('shareModal');
+            const currentUrl = window.location.href.includes('http') ? window.location.href : 'https://goodnightmyangel!.com';
+            document.getElementById('modalUrlDisplay').innerText = currentUrl;
+
+            if (modal) modal.classList.remove('hidden');
+
+            const qrContainer = document.getElementById('qrcode');
+            if (qrContainer && typeof QRCode !== 'undefined') {
+                qrContainer.innerHTML = '';
+                qrCodeInstance = new QRCode(qrContainer, {
+                    text: currentUrl,
+                    width: 160,
+                    height: 160,
+                    colorDark : "#1d3ab2",
+                    colorLight : "#ffffff",
+                    correctLevel : QRCode.CorrectLevel.H
+                });
+            }
+        }
+
+        function closeShareModal() {
+            const modal = document.getElementById('shareModal');
+            if (modal) modal.classList.add('hidden');
+        }
+
+        // Share Social Links
+        function shareToWA() {
+            const url = encodeURIComponent(window.location.href.includes('http') ? window.location.href : 'https://goodnightmyangel!.com');
+            const text = encodeURIComponent('Goodnight, My Angel! Portal Intervensi Psikososial PKM-PM Universitas Hasanuddin: ');
+            window.open(`https://api.whatsapp.com/send?text=${text}${url}`, '_blank');
+        }
+
+        function shareToFB() {
+            const url = encodeURIComponent(window.location.href.includes('http') ? window.location.href : 'https://goodnightmyangel!.com');
+            window.open(`https://www.facebook.com/sharer/sharer.php?u=${url}`, '_blank');
+        }
+
+        function shareToTW() {
+            const url = encodeURIComponent(window.location.href.includes('http') ? window.location.href : 'https://goodnightmyangel!.com');
+            const text = encodeURIComponent('Goodnight, My Angel! Membangun Dignity & Sense of Safety Anak Korban Kekerasan - PKM-PM Unhas: ');
+            window.open(`https://twitter.com/intent/tweet?text=${text}&url=${url}`, '_blank');
+        }
+
+        // Breathing Modal Logic
+        let breathingInterval = null;
+        let breathState = 0; // 0: Inhale, 1: Hold, 2: Exhale
+
+        function openBreathingModal() {
+            const modal = document.getElementById('breathingModal');
+            if (modal) modal.classList.remove('hidden');
+        }
+
+        function closeBreathingModal() {
+            const modal = document.getElementById('breathingModal');
+            if (modal) modal.classList.add('hidden');
+            if (breathingInterval) {
+                clearInterval(breathingInterval);
+                breathingInterval = null;
+                document.getElementById('breathStartBtn').innerText = 'Mulai Latihan (4 Detik)';
+            }
+        }
+
+        function toggleBreathingAnimation() {
+            const btn = document.getElementById('breathStartBtn');
+            const circle = document.getElementById('breathCircle');
+            const text = document.getElementById('breathText');
+            const subtext = document.getElementById('breathSubtext');
+
+            if (breathingInterval) {
+                clearInterval(breathingInterval);
+                breathingInterval = null;
+                btn.innerText = 'Mulai Latihan (4 Detik)';
+                text.innerText = 'Siap';
+                subtext.innerText = 'Klik tombol untuk memulai sesi rileksasi.';
+                circle.style.transform = 'scale(0.9)';
+                return;
+            }
+
+            btn.innerText = 'Hentikan Latihan';
+            breathState = 0;
+
+            const runBreathingCycle = () => {
+                if (breathState === 0) {
+                    text.innerText = 'Tarik Napas';
+                    subtext.innerText = 'Hirup perlahan dalam 4 detik...';
+                    circle.style.transform = 'scale(1.25)';
+                    breathState = 1;
+                } else if (breathState === 1) {
+                    text.innerText = 'Tahan Napas';
+                    subtext.innerText = 'Tahan napas sejenak, rasakan ketenangan...';
+                    circle.style.transform = 'scale(1.25)';
+                    breathState = 2;
+                } else {
+                    text.innerText = 'Hembuskan';
+                    subtext.innerText = 'Hembuskan perlahan lewat mulut...';
+                    circle.style.transform = 'scale(0.85)';
+                    breathState = 0;
+                }
+            };
+
+            runBreathingCycle();
+            breathingInterval = setInterval(runBreathingCycle, 4000);
+        }
+    </script>
+</body>
+</html>
